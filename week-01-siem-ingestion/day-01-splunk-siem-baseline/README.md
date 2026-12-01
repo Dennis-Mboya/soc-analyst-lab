@@ -1,34 +1,88 @@
-# SOC Analyst Home Lab & Detection Engineering
+﻿# Lab 01: Splunk Enterprise 10.6.2.5 Setup & Internal Telemetry Baseline
 
-A hands-on cybersecurity portfolio documenting the deployment, configuration, log ingestion, SPL detection engineering, and incident investigation workflows of a local **Splunk Enterprise** SIEM home lab.
+## 1. Objective
+Deploy and validate an on-premises **Splunk Enterprise 10.6.2.5** Security Information and Event Management (SIEM) server on Kali Linux, establish an isolated VirtualBox Host-Only network (`192.168.56.0/24`) for future endpoint log forwarding, and verify internal SIEM telemetry (`_internal`) using Search Processing Language (SPL).
 
-## Lab Architecture Overview
+---
 
-* **Windows 11 Endpoint Host:** Forwards Windows Event Logs and Sysmon telemetry via Splunk Universal Forwarder over an isolated Oracle VirtualBox Host-Only Network (`192.168.56.x`).
-* **Kali Linux SIEM Server VM:** Hosts **Splunk Enterprise 10.6.2.5** (`:8000` Web UI / `:9997` receiving) for log indexing, SPL detection queries, scheduled alerts, and SOC dashboards.
+## 2. Lab Topology
 
-## Security & Sanitization Policy
-* Raw telemetry exports (`.log`, `.evtx`, `.csv`, `.json`), installer archives, and environment variables (`.env`) are excluded via `.gitignore`.
-* All published lab reports use sanitized host/IP identifiers, redacted session tokens, and reproducible SPL queries rather than unredacted screenshots.
+```mermaid
+flowchart LR
+    subgraph Host["Windows 11 Host (16 GB RAM)"]
+        EP["Endpoint Telemetry<br/>(Planned Universal Forwarder)"]
+        VBOX["Oracle VirtualBox<br/>Host-Only: 192.168.56.x"]
+    end
 
-## Lab Roadmap & Implementation Tracker
+    subgraph SIEM["Kali Linux SIEM VM (2 vCPU, ~3.8 GiB RAM)"]
+        NIC1["eth0: NAT (10.0.2.15/24)<br/>Package Retrieval"]
+        NIC2["eth1: Host-Only (192.168.56.101/24)<br/>Isolated Lab Network"]
+        SPLUNK["Splunk Enterprise 10.6.2.5<br/>splunkd + Splunk Web (:8000)"]
+        INT["Internal Logs (_internal)<br/>splunkd, splunkd_access, sidecar"]
+        SEARCH["Search & Reporting<br/>Field Extraction & stats"]
+    end
 
-### Phase 1: SIEM Deployment & Log Ingestion
-| Lab | Title | Status | Report |
-| :-: | :--- | :-: | :--- |
-| 01 | Splunk Enterprise 10.6.2.5 Setup & Internal Telemetry Baseline | Completed | [View Lab](week-01-siem-ingestion/day-01-splunk-siem-baseline/README.md) |
-| 02 | Splunk Receiving (`9997`) & Windows Universal Forwarder Setup | Planned | — |
-| 03 | Windows Event Logs (`Security`, `System`, `Application`) Ingestion | Planned | — |
-| 04 | Sysmon Deployment & Operational Telemetry Forwarding | Planned | — |
-| 05 | Linux Endpoint Syslog & Authentication Log Ingestion | Planned | — |
-| 06 | SPL Core Search, Field Extraction & Statistical Aggregation | Planned | — |
-| 07 | Phase 1 Milestone: Endpoint & SIEM Health Overview Dashboard | Planned | — |
+    EP -. "Planned Log Forwarding" .-> NIC2
+    NIC2 --> SPLUNK
+    NIC1 --> SPLUNK
+    INT --> SPLUNK
+    SPLUNK --> SEARCH
 
-### Phase 2: Endpoint & Authentication Threat Detection
-* **Labs 08–14:** Brute-force detection (`4625`/`4624`), privilege escalation auditing (`4720`/`4732`), encoded PowerShell (`4104`), persistence mechanisms (`4698`/`7045`/Sysmon `13`), LSASS access (`Sysmon 10`), process tree anomalies, and MITRE ATT&CK detection mapping.
+3. Environment & Network Configuration
+SIEM Operating System: Kali Linux VM (2 vCPU, 3.8 GiB RAM)
 
-### Phase 3: Network Security Monitoring & Web Attack Analysis
-* **Labs 15–21:** Outbound network/DNS beaconing (`Sysmon 3`/`22`), HTTP baseline analysis, web scanner detection, SQLi/XSS payload hunting, internal lateral movement checks, lookup enrichment, and a Network & Web Hunting Dashboard.
+SIEM Software: Splunk Enterprise 10.6.2.5 (.deb package installation under /opt/splunk)
 
-### Phase 4: Automation, Attack Simulations & Incident Response
-* **Labs 22–30:** Scheduled Splunk alerts, Python log parser & IOC extractor, automated threat-intel enrichment, two end-to-end atomic attack simulations with full SOC Incident Reports, repository sanitization audit, and capstone review.
+Network Segmentation:
+
+eth0 (10.0.2.15/24 – NAT): Internet access for package updates and software downloads.
+
+eth1 (192.168.56.101/24 – Host-Only): Isolated lab management and log-ingestion subnet shared with the Windows 11 host (192.168.56.x).
+
+Service Ports:
+
+8000/tcp: Splunk Web UI (http://192.168.56.101:8000)
+
+8089/tcp: Splunk Management REST API (splunkd)
+
+4. Deployment & Service Verification
+Installation & Boot-Start Enablement
+sudo dpkg -i splunk-10.6.2.5-linux-amd64.deb
+sudo /opt/splunk/bin/splunk start --accept-license
+sudo /opt/splunk/bin/splunk enable boot-start -user splunk
+
+Runtime & Port Health Checks
+sudo /opt/splunk/bin/splunk status
+sudo ss -tulpn | grep -E '8000|8089'
+
+Observed State: Both splunkd and splunkweb active; TCP listeners confirmed on :8000 and :8089.
+
+5. Internal Telemetry Baseline (SPL)
+5.1 Index & Sourcetype Inventory
+Verify active internal event volume across Splunk's built-in _internal index:
+
+index=_internal earliest=-24h
+| stats count by sourcetype
+| sort - count
+Key Sourcetypes Observed: splunkd, splunkd_access, splunk_web_access, metrics, and splunkd_ui_access
+
+5.2 Splunk Web Access & Authentication Audit
+Inspect web interface HTTP requests and status codes during initial baseline testing:
+
+index=_internal sourcetype=splunk_web_access earliest=-24h
+| table _time clientip user method uri status
+| head 20
+
+5.3 Daemon Error & Warning Triage
+Check splunkd operational logs for startup warnings or indexing bottlenecks:
+
+index=_internal sourcetype=splunkd log_level IN ("WARN", "ERROR") earliest=-24h
+| stats count by log_level component
+| sort - count
+
+6. Key Findings & Next Steps
+Baseline Stability: Splunk Enterprise 10.6.2.5 operates reliably within 3.8 GiB RAM on Kali Linux with zero critical indexing errors in _internal.
+
+Network Readiness: Host-Only interface 192.168.56.101 is reachable from the Windows 11 host and isolated from external network traffic.
+
+Next Step (Lab 02): Enable Splunk receiving on 9997/tcp and deploy the Splunk Universal Forwarder on the Windows 11 endpoint host.
