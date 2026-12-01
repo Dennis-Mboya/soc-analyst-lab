@@ -1,0 +1,34 @@
+# SOC Analyst Home Lab & Detection Engineering
+
+A hands-on cybersecurity portfolio documenting the deployment, configuration, log ingestion, SPL detection engineering, and incident investigation workflows of a local **Splunk Enterprise** SIEM home lab.
+
+## Lab Architecture Overview
+
+* **Windows 11 Endpoint Host:** Forwards Windows Event Logs and Sysmon telemetry via Splunk Universal Forwarder over an isolated Oracle VirtualBox Host-Only Network (`192.168.56.x`).
+* **Kali Linux SIEM Server VM:** Hosts **Splunk Enterprise 10.6.2.5** (`:8000` Web UI / `:9997` receiving) for log indexing, SPL detection queries, scheduled alerts, and SOC dashboards.
+
+## Security & Sanitization Policy
+* Raw telemetry exports (`.log`, `.evtx`, `.csv`, `.json`), installer archives, and environment variables (`.env`) are excluded via `.gitignore`.
+* All published lab reports use sanitized host/IP identifiers, redacted session tokens, and reproducible SPL queries rather than unredacted screenshots.
+
+## Lab Roadmap & Implementation Tracker
+
+### Phase 1: SIEM Deployment & Log Ingestion
+| Lab | Title | Status | Report |
+| :-: | :--- | :-: | :--- |
+| 01 | Splunk Enterprise 10.6.2.5 Setup & Internal Telemetry Baseline | Completed | [View Lab](week-01-siem-ingestion/day-01-splunk-siem-baseline/README.md) |
+| 02 | Splunk Receiving (`9997`) & Windows Universal Forwarder Setup | Planned | — |
+| 03 | Windows Event Logs (`Security`, `System`, `Application`) Ingestion | Planned | — |
+| 04 | Sysmon Deployment & Operational Telemetry Forwarding | Planned | — |
+| 05 | Linux Endpoint Syslog & Authentication Log Ingestion | Planned | — |
+| 06 | SPL Core Search, Field Extraction & Statistical Aggregation | Planned | — |
+| 07 | Phase 1 Milestone: Endpoint & SIEM Health Overview Dashboard | Planned | — |
+
+### Phase 2: Endpoint & Authentication Threat Detection
+* **Labs 08–14:** Brute-force detection (`4625`/`4624`), privilege escalation auditing (`4720`/`4732`), encoded PowerShell (`4104`), persistence mechanisms (`4698`/`7045`/Sysmon `13`), LSASS access (`Sysmon 10`), process tree anomalies, and MITRE ATT&CK detection mapping.
+
+### Phase 3: Network Security Monitoring & Web Attack Analysis
+* **Labs 15–21:** Outbound network/DNS beaconing (`Sysmon 3`/`22`), HTTP baseline analysis, web scanner detection, SQLi/XSS payload hunting, internal lateral movement checks, lookup enrichment, and a Network & Web Hunting Dashboard.
+
+### Phase 4: Automation, Attack Simulations & Incident Response
+* **Labs 22–30:** Scheduled Splunk alerts, Python log parser & IOC extractor, automated threat-intel enrichment, two end-to-end atomic attack simulations with full SOC Incident Reports, repository sanitization audit, and capstone review.

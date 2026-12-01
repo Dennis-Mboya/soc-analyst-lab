@@ -1,0 +1,10 @@
+﻿*.log
+*.evtx
+*.csv
+*.json
+*.zip
+*.deb
+.env
+.DS_Store
+Thumbs.db
+__pycache__/
