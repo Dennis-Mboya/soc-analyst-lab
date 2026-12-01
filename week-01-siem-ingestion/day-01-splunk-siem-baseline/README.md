@@ -86,3 +86,4 @@ Baseline Stability: Splunk Enterprise 10.6.2.5 operates reliably within 3.8 GiB 
 Network Readiness: Host-Only interface 192.168.56.101 is reachable from the Windows 11 host and isolated from external network traffic.
 
 Next Step (Lab 02): Enable Splunk receiving on 9997/tcp and deploy the Splunk Universal Forwarder on the Windows 11 endpoint host.
+
