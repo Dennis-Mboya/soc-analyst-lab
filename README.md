@@ -16,7 +16,7 @@ A hands-on cybersecurity portfolio documenting the deployment, configuration, lo
 ### Phase 1: SIEM Deployment & Log Ingestion
 | Lab | Title | Status | Report |
 | :-: | :--- | :-: | :--- |
-| 01 | Splunk Enterprise 10.6.2.5 Setup & Internal Telemetry Baseline | Completed | [View Lab](week-01-siem-ingestion/day-01-splunk-siem-baseline/README.md) |
+| 01 | Splunk Enterprise 10.6.2.5 Setup & Internal Telemetry Baseline | Completed | [View Lab](https://github.com/Dennis-Mboya/soc-analyst-lab/blob/main/week-01-siem-ingestion/day-01-splunk-siem-baseline/README.md) |
 | 02 | Splunk Receiving (`9997`) & Windows Universal Forwarder Setup | Planned | — |
 | 03 | Windows Event Logs (`Security`, `System`, `Application`) Ingestion | Planned | — |
 | 04 | Sysmon Deployment & Operational Telemetry Forwarding | Planned | — |
