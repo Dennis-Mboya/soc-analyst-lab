@@ -32,3 +32,4 @@ A hands-on cybersecurity portfolio documenting the deployment, configuration, lo
 
 ### Phase 4: Automation, Attack Simulations & Incident Response
 * **Labs 22–30:** Scheduled Splunk alerts, Python log parser & IOC extractor, automated threat-intel enrichment, two end-to-end atomic attack simulations with full SOC Incident Reports, repository sanitization audit, and capstone review.
+
