@@ -18,7 +18,7 @@ A hands-on cybersecurity portfolio documenting the deployment, configuration, lo
 | :-: | :--- | :-: | :--- |
 | 01 | Splunk Enterprise 10.6.2.5 Setup & Internal Telemetry Baseline | Completed | [View Lab](https://github.com/Dennis-Mboya/soc-analyst-lab/blob/main/week-01-siem-ingestion/day-01-splunk-siem-baseline/README.md) |
 | 02 | Splunk Receiving (`9997`) & Windows Universal Forwarder Setup | Completed | [View Lab](week-01-siem-ingestion/day-02-universal-forwarder-setup/README.md) |
-| 03 | Windows Event Logs (`Security`, `System`, `Application`) Ingestion | Planned | — |
+| 03 | Windows Event Logs (`Security`, `System`, `Application`) Ingestion | Completed | [View Lab](week-01-siem-ingestion/day-03-windows-event-logs/README.md) |
 | 04 | Sysmon Deployment & Operational Telemetry Forwarding | Planned | — |
 | 05 | Linux Endpoint Syslog & Authentication Log Ingestion | Planned | — |
 | 06 | SPL Core Search, Field Extraction & Statistical Aggregation | Planned | — |
