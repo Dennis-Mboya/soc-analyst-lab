@@ -62,7 +62,7 @@ index=main sourcetype="WinEventLog:*"
 | sort - count
 ```
 
-### Observed Baseline Event Distribution (15-Minute Window - 409 Events Total)
+### Observed Baseline Event Distribution (15-Minute Window — 409 Events Total)
 
 | Log Channel | Event ID | Count | Security / Operational Significance |
 | :--- | :---: | :---: | :--- |
