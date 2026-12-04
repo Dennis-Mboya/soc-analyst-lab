@@ -41,7 +41,7 @@ index = main
 ### Root Cause & Resolution (`errorCode=5`)
 * **Symptom:** `Security`, `Application`, and `System` events forwarded over `9997/tcp`, while Sysmon events were missing and `splunkd.log` reported `WinEventLogChannel::init: Init failed, unable to subscribe to Windows Event Log channel 'Microsoft-Windows-Sysmon/Operational': errorCode=5` (`ERROR_ACCESS_DENIED`).
 * **Cause:** `SplunkForwarder` ran under `NT SERVICE\SplunkForwarder` and could not subscribe to the `Microsoft-Windows-Sysmon/Operational` channel.
-* **Fix:** Reconfigured `SplunkForwarder` to run as `LocalSystem` and restarted the service:
+* **Troubleshooting & Fix:** Adding `NT SERVICE\SplunkForwarder` to **Event Log Readers** did not clear `errorCode=5` on the active service context, so `SplunkForwarder` was reconfigured to run as `LocalSystem` and restarted:
 
 ```powershell
 sc.exe config SplunkForwarder obj= "LocalSystem"
@@ -75,4 +75,5 @@ index=main source="WinEventLog:Microsoft-Windows-Sysmon/Operational"
 
 ## 5. Key Findings & Next Steps
 * **Channel Subscription Resolved:** Switching `SplunkForwarder` to `LocalSystem` eliminated `errorCode=5` and enabled full ingestion of `Microsoft-Windows-Sysmon/Operational` into `index=main`.
-* **Next Step:** Move to Lab 05 to build detection queries and correlation rules using the newly ingested Sysmon process, DNS, file, registry, and network telemetry.
+* **Next Step (Lab 05):** Ingest Linux endpoint syslog and authentication logs (`Linux Endpoint Syslog & Authentication Log Ingestion`) into Splunk and validate authentication telemetry.
+
