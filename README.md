@@ -20,7 +20,7 @@ A hands-on cybersecurity portfolio documenting the deployment, configuration, lo
 | 02 | Splunk Receiving (`9997`) & Windows Universal Forwarder Setup | Completed | [View Lab](week-01-siem-ingestion/day-02-universal-forwarder-setup/README.md) |
 | 03 | Windows Event Logs (`Security`, `System`, `Application`) Ingestion | Completed | [View Lab](week-01-siem-ingestion/day-03-windows-event-logs/README.md) |
 | 04 | Sysmon Deployment & Operational Telemetry Forwarding | Completed | [View Lab](week-01-siem-ingestion/day-04-sysmon-deployment/README.md) |
-| 05 | Linux Endpoint Syslog & Authentication Log Ingestion | Planned | — |
+| 05 | Linux Endpoint Syslog & Authentication Log Ingestion | Completed | [View Lab](week-01-siem-ingestion/day-05-linux-syslog-ingestion/README.md) |
 | 06 | SPL Core Search, Field Extraction & Statistical Aggregation | Planned | — |
 | 07 | Phase 1 Milestone: Endpoint & SIEM Health Overview Dashboard | Planned | — |
 
