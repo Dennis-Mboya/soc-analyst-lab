@@ -18,11 +18,11 @@ index=main earliest=-24h
 
 | Host | Sourcetype | Event Count | Telemetry Scope |
 | :--- | :--- | :---: | :--- |
-| `Drizzy` | `WinEventLog:Microsoft-Windows-Sysmon/Operational` | `3,719` | Endpoint process, file, registry, and DNS activity |
-| `Drizzy` | `WinEventLog:Security` | `3,332` | Windows authentication, privilege, and audit events |
+| `windows-endpoint` | `WinEventLog:Microsoft-Windows-Sysmon/Operational` | `3,719` | Endpoint process, file, registry, and DNS activity |
+| `windows-endpoint` | `WinEventLog:Security` | `3,332` | Windows authentication, privilege, and audit events |
 | `kali` | `syslog` | `315` | Linux system and service journal events |
-| `Drizzy` | `WinEventLog:Application` | `223` | Windows application logs |
-| `Drizzy` | `WinEventLog:System` | `138` | Windows OS service and system events |
+| `windows-endpoint` | `WinEventLog:Application` | `223` | Windows application logs |
+| `windows-endpoint` | `WinEventLog:System` | `138` | Windows OS service and system events |
 | `kali` | `linux_secure` | `13` | Linux authentication, `sudo`, and session logs |
 
 ---
@@ -54,7 +54,7 @@ index=main earliest=-24h sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operat
 | sort - count
 ```
 
-* **Observed Result:** Host `Drizzy` recorded `2,003` Sysmon `EventCode=1` process creation events across `157` unique binaries (`unique_binaries`), including Adobe ARM, Google Updater, Intel Thunderbolt, and Lenovo Vantage service/add-in executables. Grouping by `host` with `coalesce(Image, proc_image)` avoided zero-row results when `Computer` was not populated across all events.
+* **Observed Result:** Host `windows-endpoint` recorded `2,003` Sysmon `EventCode=1` process creation events across `157` unique binaries (`unique_binaries`), including Adobe ARM, Google Updater, Intel Thunderbolt, and Lenovo Vantage service/add-in executables. Grouping by `host` with `coalesce(Image, proc_image)` avoided zero-row results when `Computer` was not populated across all events.
 
 ---
 
