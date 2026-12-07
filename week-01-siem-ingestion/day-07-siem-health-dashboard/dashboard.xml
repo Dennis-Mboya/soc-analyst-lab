@@ -1,0 +1,62 @@
+﻿<dashboard version="1.1" theme="dark">
+  <label>Phase 1 - SIEM Operational Health &amp; Ingestion Overview</label>
+  <description>Operational telemetry health, normalized endpoint coverage, and ingestion volume across Windows and Linux endpoints.</description>
+  <row>
+    <panel>
+      <title>Total Ingested Events (24h)</title>
+      <single>
+        <search>
+          <query>index=main earliest=-24h | stats count</query>
+          <earliest>-24h@h</earliest>
+          <latest>now</latest>
+        </search>
+        <option name="drilldown">none</option>
+        <option name="refresh.display">progressbar</option>
+      </single>
+    </panel>
+    <panel>
+      <title>Events by Normalized Endpoint &amp; Sourcetype</title>
+      <chart>
+        <search>
+          <query>index=main earliest=-24h | eval endpoint=if(host=="kali", "kali", "windows-endpoint") | chart count over endpoint by sourcetype</query>
+          <earliest>-24h@h</earliest>
+          <latest>now</latest>
+        </search>
+        <option name="charting.chart">column</option>
+        <option name="charting.chart.stackMode">stacked</option>
+        <option name="charting.drilldown">none</option>
+        <option name="refresh.display">progressbar</option>
+      </chart>
+    </panel>
+  </row>
+  <row>
+    <panel>
+      <title>Ingestion Volume Over Time by Log Family</title>
+      <chart>
+        <search>
+          <query>index=main earliest=-24h | eval log_family=case(sourcetype=="WinEventLog:Microsoft-Windows-Sysmon/Operational", "Windows Sysmon", sourcetype LIKE "WinEventLog:%", "Windows Event Logs", sourcetype IN ("linux_secure", "syslog"), "Linux Syslog &amp; Auth", 1=1, "Other") | timechart span=1h count by log_family</query>
+          <earliest>-24h@h</earliest>
+          <latest>now</latest>
+        </search>
+        <option name="charting.chart">line</option>
+        <option name="charting.drilldown">none</option>
+        <option name="refresh.display">progressbar</option>
+      </chart>
+    </panel>
+  </row>
+  <row>
+    <panel>
+      <title>Endpoint Last-Seen &amp; Event Breakdown</title>
+      <table>
+        <search>
+          <query>index=main earliest=-24h | eval endpoint=if(host=="kali", "kali", "windows-endpoint") | stats count earliest(_time) as first_seen latest(_time) as last_seen by endpoint sourcetype | convert ctime(first_seen) ctime(last_seen) | sort - count</query>
+          <earliest>-24h@h</earliest>
+          <latest>now</latest>
+        </search>
+        <option name="count">20</option>
+        <option name="drilldown">none</option>
+        <option name="refresh.display">progressbar</option>
+      </table>
+    </panel>
+  </row>
+</dashboard>

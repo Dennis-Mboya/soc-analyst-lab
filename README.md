@@ -22,7 +22,7 @@ A hands-on cybersecurity portfolio documenting the deployment, configuration, lo
 | 04 | Sysmon Deployment & Operational Telemetry Forwarding | Completed | [View Lab](week-01-siem-ingestion/day-04-sysmon-deployment/README.md) |
 | 05 | Linux Endpoint Syslog & Authentication Log Ingestion | Completed | [View Lab](week-01-siem-ingestion/day-05-linux-syslog-ingestion/README.md) |
 | 06 | Core SPL Search Commands, Field Extraction & Statistical Aggregation | Completed | [View Lab](week-01-siem-ingestion/day-06-spl-search-aggregation/README.md) |
-| 07 | Phase 1 Milestone: Endpoint & SIEM Health Overview Dashboard | Planned | — |
+| 07 | Phase 1 SIEM Operational Health & Ingestion Dashboard | Completed | [View Lab](week-01-siem-ingestion/day-07-siem-health-dashboard/README.md) |
 
 ### Phase 2: Endpoint & Authentication Threat Detection
 * **Labs 08–14:** Brute-force detection (`4625`/`4624`), privilege escalation auditing (`4720`/`4732`), encoded PowerShell (`4104`), persistence mechanisms (`4698`/`7045`/Sysmon `13`), LSASS access (`Sysmon 10`), process tree anomalies, and MITRE ATT&CK detection mapping.
