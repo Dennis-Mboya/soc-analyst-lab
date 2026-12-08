@@ -25,8 +25,16 @@ A hands-on cybersecurity portfolio documenting the deployment, configuration, lo
 | 07 | Phase 1 SIEM Operational Health & Ingestion Dashboard | Completed | [View Lab](week-01-siem-ingestion/day-07-siem-health-dashboard/README.md) |
 
 ### Phase 2: Endpoint & Authentication Threat Detection
-* **Labs 08–14:** Brute-force detection (`4625`/`4624`), privilege escalation auditing (`4720`/`4732`), encoded PowerShell (`4104`), persistence mechanisms (`4698`/`7045`/Sysmon `13`), LSASS access (`Sysmon 10`), process tree anomalies, and MITRE ATT&CK detection mapping.
 
+| Lab | Title | Status | Report |
+| :--- | :--- | :--- | :--- |
+| 08 | Multi-Source Threat Hunting & Privilege/Execution Baselining | Completed | [View Lab](week-02-detection-engineering/day-08-multi-source-threat-hunting/README.md) |
+| 09 | Brute-Force & Failed Authentication Detection (4625 / 4624) | Planned | Pending |
+| 10 | Privilege Escalation & Group Membership Auditing (4728 / 4732) | Planned | Pending |
+| 11 | Encoded PowerShell & Script Block Hunting (4104) | Planned | Pending |
+| 12 | Persistence Mechanisms Detection (4698 / 7045 / Sysmon 13) | Planned | Pending |
+| 13 | LSASS Credential Access Detection (Sysmon 10) | Planned | Pending |
+| 14 | Process Tree Anomalies & MITRE ATT&CK Mapping | Planned | Pending |
 ### Phase 3: Network Security Monitoring & Web Attack Analysis
 * **Labs 15–21:** Outbound network/DNS beaconing (`Sysmon 3`/`22`), HTTP baseline analysis, web scanner detection, SQLi/XSS payload hunting, internal lateral movement checks, lookup enrichment, and a Network & Web Hunting Dashboard.
 
