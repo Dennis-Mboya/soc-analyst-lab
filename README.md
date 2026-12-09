@@ -29,7 +29,7 @@ A hands-on cybersecurity portfolio documenting the deployment, configuration, lo
 | Lab | Title | Status | Report |
 | :--- | :--- | :--- | :--- |
 | 08 | Multi-Source Threat Hunting & Privilege/Execution Baselining | Completed | [View Lab](week-02-detection-engineering/day-08-multi-source-threat-hunting/README.md) |
-| 09 | Brute-Force & Failed Authentication Detection (4625 / 4624) | Planned | Pending |
+| 09 | Brute-Force & Failed Authentication Detection (4625 / 4624) | Completed | [View Lab](week-02-detection-engineering/day-09-brute-force-auth-detection/README.md) |
 | 10 | Privilege Escalation & Group Membership Auditing (4728 / 4732) | Planned | Pending |
 | 11 | Encoded PowerShell & Script Block Hunting (4104) | Planned | Pending |
 | 12 | Persistence Mechanisms Detection (4698 / 7045 / Sysmon 13) | Planned | Pending |
