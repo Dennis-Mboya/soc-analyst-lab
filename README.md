@@ -32,7 +32,7 @@ A hands-on cybersecurity portfolio documenting the deployment, configuration, lo
 | 09 | Brute-Force & Failed Authentication Detection (4625 / 4624) | Completed | [View Lab](week-02-detection-engineering/day-09-brute-force-auth-detection/README.md) |
 | 10 | Privilege Escalation & Group Membership Auditing (4728 / 4732) | Completed | [View Lab](week-02-detection-engineering/day-10-privilege-escalation-group-auditing/README.md) |
 | 11 | Encoded PowerShell & Script Block Hunting (4104) | Completed | [View Lab](week-02-detection-engineering/day-11-encoded-powershell-hunting/README.md) |
-| 12 | Persistence Mechanisms Detection (4698 / 7045 / Sysmon 13) | Planned | Pending |
+| 12 | Persistence Mechanisms Detection (4698 / 7045 / Sysmon 13) | Completed | [View Lab](week-02-detection-engineering/day-12-persistence-mechanisms-detection/README.md) |
 | 13 | LSASS Credential Access Detection (Sysmon 10) | Planned | Pending |
 | 14 | Process Tree Anomalies & MITRE ATT&CK Mapping | Planned | Pending |
 ### Phase 3: Network Security Monitoring & Web Attack Analysis
