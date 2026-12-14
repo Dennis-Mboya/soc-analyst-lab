@@ -34,7 +34,7 @@ A hands-on cybersecurity portfolio documenting the deployment, configuration, lo
 | 11 | Encoded PowerShell & Script Block Hunting (4104) | Completed | [View Lab](week-02-detection-engineering/day-11-encoded-powershell-hunting/README.md) |
 | 12 | Persistence Mechanisms Detection (4698 / 7045 / Sysmon 13) | Completed | [View Lab](week-02-detection-engineering/day-12-persistence-mechanisms-detection/README.md) |
 | 13 | LSASS Credential Access Detection (Sysmon 10) | Completed | [View Lab](week-02-detection-engineering/day-13-lsass-credential-access/README.md) |
-| 14 | Process Tree Anomalies & MITRE ATT&CK Mapping | Planned | Pending |
+| 14 | Process Tree Anomalies & MITRE ATT&CK Mapping | Completed | [View Lab](week-02-detection-engineering/day-14-process-tree-mitre-mapping/README.md) |
 ### Phase 3: Network Security Monitoring & Web Attack Analysis
 * **Labs 15–21:** Outbound network/DNS beaconing (`Sysmon 3`/`22`), HTTP baseline analysis, web scanner detection, SQLi/XSS payload hunting, internal lateral movement checks, lookup enrichment, and a Network & Web Hunting Dashboard.
 
