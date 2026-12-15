@@ -36,9 +36,18 @@ A hands-on cybersecurity portfolio documenting the deployment, configuration, lo
 | 13 | LSASS Credential Access Detection (Sysmon 10) | Completed | [View Lab](week-02-detection-engineering/day-13-lsass-credential-access/README.md) |
 | 14 | Process Tree Anomalies & MITRE ATT&CK Mapping | Completed | [View Lab](week-02-detection-engineering/day-14-process-tree-mitre-mapping/README.md) |
 ### Phase 3: Network Security Monitoring & Web Attack Analysis
-* **Labs 15–21:** Outbound network/DNS beaconing (`Sysmon 3`/`22`), HTTP baseline analysis, web scanner detection, SQLi/XSS payload hunting, internal lateral movement checks, lookup enrichment, and a Network & Web Hunting Dashboard.
 
-### Phase 4: Automation, Attack Simulations & Incident Response
+| Lab | Title | Status | Report |
+| :--- | :--- | :--- | :--- |
+| 15 | Outbound Network & DNS Beaconing Detection (Sysmon 3 / 22) | Completed | [View Lab](week-03-network-web-hunting/day-15-outbound-dns-beaconing/README.md) |
+| 16 | HTTP Traffic Baseline & User-Agent Profiling | Planned | Pending |
+| 17 | Web Vulnerability Scanner & Recon Detection | Planned | Pending |
+| 18 | SQL Injection & XSS Payload Hunting in Web Logs | Planned | Pending |
+| 19 | Internal Lateral Movement & East-West Port Checks | Planned | Pending |
+| 20 | Threat-Intel & Asset Lookup Enrichment (`lookup` / `inputlookup`) | Planned | Pending |
+| 21 | Phase 3 Network & Web Threat Hunting Dashboard | Planned | Pending |
+## Phase 4: Automation, Attack Simulations & Incident Response
 * **Labs 22–30:** Scheduled Splunk alerts, Python log parser & IOC extractor, automated threat-intel enrichment, two end-to-end atomic attack simulations with full SOC Incident Reports, repository sanitization audit, and capstone review.
+
 
 
