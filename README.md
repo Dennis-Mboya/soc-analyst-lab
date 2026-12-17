@@ -1,4 +1,4 @@
-﻿# SOC Analyst Home Lab & Detection Engineering
+# SOC Analyst Home Lab & Detection Engineering
 
 A hands-on cybersecurity portfolio documenting the deployment, configuration, log ingestion, SPL detection engineering, and incident investigation workflows of a local **Splunk Enterprise** SIEM home lab.
 
@@ -41,7 +41,7 @@ A hands-on cybersecurity portfolio documenting the deployment, configuration, lo
 | :--- | :--- | :--- | :--- |
 | 15 | Outbound Network & DNS Beaconing Detection (Sysmon 3 / 22) | Completed | [View Lab](week-03-network-web-hunting/day-15-outbound-dns-beaconing/README.md) |
 | 16 | HTTP Traffic Baseline & User-Agent Profiling | Completed | [View Lab](week-03-network-web-hunting/day-16-http-baseline-user-agent/README.md) |
-| 17 | Web Vulnerability Scanner & Recon Detection | Planned | Pending |
+| 17 | Web Vulnerability Scanner & Recon Detection | Completed | [View Lab](week-03-network-web-hunting/day-17-web-scanner-recon-detection/README.md) |
 | 18 | SQL Injection & XSS Payload Hunting in Web Logs | Planned | Pending |
 | 19 | Internal Lateral Movement & East-West Port Checks | Planned | Pending |
 | 20 | Threat-Intel & Asset Lookup Enrichment (`lookup` / `inputlookup`) | Planned | Pending |
