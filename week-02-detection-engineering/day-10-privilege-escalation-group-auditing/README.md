@@ -1,4 +1,4 @@
-﻿# Lab 10: Privilege Escalation & Group Membership Auditing (4728 / 4732 / 4672)
+# Lab 10: Privilege Escalation & Group Membership Auditing (4728 / 4732 / 4672)
 
 ## 1. Objective
 Audit Windows local/global security group additions (`EventCode=4728` / `4732`), special privilege assignments (`EventCode=4672`), and Linux privilege/session commands (`linux_secure` / `syslog`) to establish a privilege baseline and identify account manipulation or privilege escalation indicators (**MITRE ATT&CK T1098** and **T1078**).

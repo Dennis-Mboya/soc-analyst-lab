@@ -1,4 +1,4 @@
-﻿# Lab 14: Process Tree Anomalies & MITRE ATT&CK Mapping
+# Lab 14: Process Tree Anomalies & MITRE ATT&CK Mapping
 
 ## 1. Objective
 Detect parent-child process tree anomalies, Living-off-the-Land Binary (LOLBin) executions, and binary path/masquerading indicators using Sysmon `EventCode=1` (`ProcessCreate`), mapped to **MITRE ATT&CK T1059**, **T1218**, and **T1036**.

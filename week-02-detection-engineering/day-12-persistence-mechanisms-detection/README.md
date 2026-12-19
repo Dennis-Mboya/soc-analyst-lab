@@ -1,4 +1,4 @@
-﻿# Lab 12: Persistence Mechanisms Detection (4698 / 7045 / Sysmon EventCode=13)
+# Lab 12: Persistence Mechanisms Detection (4698 / 7045 / Sysmon EventCode=13)
 
 ## 1. Objective
 Detect and baseline host persistence mechanisms across Windows Scheduled Tasks (`EventCode=4698`), Windows Services (`EventCode=7045`), Sysmon Registry Value Modifications (`EventCode=13`), and Linux scheduled/service logs (`linux_secure` / `syslog`), mapped to **MITRE ATT&CK T1053**, **T1543**, and **T1547**.

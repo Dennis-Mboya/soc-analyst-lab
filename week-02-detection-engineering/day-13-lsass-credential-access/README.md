@@ -1,4 +1,4 @@
-﻿# Lab 13: LSASS Credential Access Detection (Sysmon EventCode=10)
+# Lab 13: LSASS Credential Access Detection (Sysmon EventCode=10)
 
 ## 1. Objective
 Build and validate Search Processing Language (SPL) detection queries for process access attempts targeting `lsass.exe` using Sysmon `EventCode=10` (`ProcessAccess`), classify high-risk `GrantedAccess` permission masks, and audit endpoint Sysmon telemetry coverage mapped to **MITRE ATT&CK T1003.001 (OS Credential Dumping: LSASS Memory)**.

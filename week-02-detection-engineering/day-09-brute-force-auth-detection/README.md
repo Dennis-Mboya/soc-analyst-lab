@@ -1,4 +1,4 @@
-﻿# Lab 09: Brute-Force & Failed Authentication Detection (4625 / 4624)
+# Lab 09: Brute-Force & Failed Authentication Detection (4625 / 4624)
 
 ## 1. Objective
 Build and validate Search Processing Language (SPL) detection and correlation queries for failed Windows logons (`EventCode=4625`), failed-to-successful logon correlation (`4625` followed by `4624`), and Linux authentication/privilege events (`linux_secure` / `syslog`), mapped to **MITRE ATT&CK T1110 (Brute Force)** and **T1078 (Valid Accounts)**.

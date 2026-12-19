@@ -1,4 +1,4 @@
-﻿# Lab 11: Encoded PowerShell & Script Block Hunting (4104 & Sysmon EventCode=1)
+# Lab 11: Encoded PowerShell & Script Block Hunting (4104 & Sysmon EventCode=1)
 
 ## 1. Objective
 Hunt for encoded/obfuscated PowerShell command lines in Sysmon process creation telemetry (`EventCode=1`), evaluate PowerShell Script Block logging visibility (`EventCode=4104`), and baseline non-forwarder parent processes spawning PowerShell on `windows-endpoint`, mapped to **MITRE ATT&CK T1059.001** and **T1027**.
