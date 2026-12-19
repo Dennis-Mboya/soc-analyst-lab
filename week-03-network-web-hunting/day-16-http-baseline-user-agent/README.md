@@ -1,4 +1,4 @@
-﻿# Lab 16: HTTP Traffic Baseline & User-Agent Profiling
+# Lab 16: HTTP Traffic Baseline & User-Agent Profiling
 
 ## 1. Objective
 Audit available HTTP/web/proxy log sources in Splunk, baseline client `User-Agent` strings, HTTP methods, status codes, and source IPs, and distinguish browser traffic from scripted/CLI or missing-`User-Agent` clients mapped to **MITRE ATT&CK T1071.001** and **T1190**.
@@ -9,8 +9,8 @@ Audit available HTTP/web/proxy log sources in Splunk, baseline client `User-Agen
 
 | Lab | Title | Status | Report |
 | :--- | :--- | :--- | :--- |
-| 15 | Outbound Network & DNS Beaconing Detection (Sysmon 3 / 22) | Completed | [View Lab](week-03-network-web-hunting/day-15-outbound-dns-beaconing/README.md) |
-| 16 | HTTP Traffic Baseline & User-Agent Profiling | Completed | [View Lab](week-03-network-web-hunting/day-16-http-baseline-user-agent/README.md) |
+| 15 | Outbound Network & DNS Beaconing Detection (Sysmon 3 / 22) | Completed | [View Lab](../day-15-outbound-dns-beaconing/README.md) |
+| 16 | HTTP Traffic Baseline & User-Agent Profiling | Completed | [View Lab](../day-16-http-baseline-user-agent/README.md) |
 | 17 | Web Vulnerability Scanner & Recon Detection | Planned | Pending |
 | 18 | SQL Injection & XSS Payload Hunting in Web Logs | Planned | Pending |
 | 19 | Internal Lateral Movement & East-West Port Checks | Planned | Pending |

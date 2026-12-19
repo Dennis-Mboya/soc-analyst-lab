@@ -1,4 +1,4 @@
-﻿# Lab 15: Outbound Network & DNS Beaconing Detection (Sysmon EventCode=3 / EventCode=22)
+# Lab 15: Outbound Network & DNS Beaconing Detection (Sysmon EventCode=3 / EventCode=22)
 
 ## 1. Objective
 Audit Sysmon network connection (`EventCode=3`) and DNS query (`EventCode=22`) telemetry coverage, map DNS lookups to calling processes, and analyze outbound connection cadence/jitter for beaconing indicators mapped to **MITRE ATT&CK T1071** and **T1568**.
@@ -9,7 +9,7 @@ Audit Sysmon network connection (`EventCode=3`) and DNS query (`EventCode=22`) t
 
 | Lab | Title | Status | Report |
 | :--- | :--- | :--- | :--- |
-| 15 | Outbound Network & DNS Beaconing Detection (Sysmon 3 / 22) | Completed | [View Lab](week-03-network-web-hunting/day-15-outbound-dns-beaconing/README.md) |
+| 15 | Outbound Network & DNS Beaconing Detection (Sysmon 3 / 22) | Completed | [View Lab](../day-15-outbound-dns-beaconing/README.md) |
 | 16 | HTTP Traffic Baseline & User-Agent Profiling | Planned | Pending |
 | 17 | Web Vulnerability Scanner & Recon Detection | Planned | Pending |
 | 18 | SQL Injection & XSS Payload Hunting in Web Logs | Planned | Pending |
