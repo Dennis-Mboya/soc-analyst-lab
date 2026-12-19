@@ -4,22 +4,7 @@
 Audit Sysmon network connection (`EventCode=3`) and DNS query (`EventCode=22`) telemetry coverage, map DNS lookups to calling processes, and analyze outbound connection cadence/jitter for beaconing indicators mapped to **MITRE ATT&CK T1071** and **T1568**.
 
 ---
-
-## 2. Phase 3 Lab Tracking Table
-
-| Lab | Title | Status | Report |
-| :--- | :--- | :--- | :--- |
-| 15 | Outbound Network & DNS Beaconing Detection (Sysmon 3 / 22) | Completed | [View Lab](../day-15-outbound-dns-beaconing/README.md) |
-| 16 | HTTP Traffic Baseline & User-Agent Profiling | Planned | Pending |
-| 17 | Web Vulnerability Scanner & Recon Detection | Planned | Pending |
-| 18 | SQL Injection & XSS Payload Hunting in Web Logs | Planned | Pending |
-| 19 | Internal Lateral Movement & East-West Port Checks | Planned | Pending |
-| 20 | Threat-Intel & Asset Lookup Enrichment (`lookup` / `inputlookup`) | Planned | Pending |
-| 21 | Phase 3 Network & Web Threat Hunting Dashboard | Planned | Pending |
-
----
-
-## 3. Step 1: Sysmon Network (`EventCode=3`) & DNS (`EventCode=22`) Coverage
+## 2. Step 1: Sysmon Network (`EventCode=3`) & DNS (`EventCode=22`) Coverage
 
 ```spl
 index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode IN (3, 22)
@@ -32,7 +17,7 @@ index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCo
 
 ---
 
-## 4. Step 2: DNS Queries by Process (`EventCode=22`)
+## 3. Step 2: DNS Queries by Process (`EventCode=22`)
 
 ```spl
 index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode=22
@@ -50,7 +35,7 @@ index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCo
 
 ---
 
-## 5. Step 3: Outbound Connections & Beacon Cadence (`EventCode=3`)
+## 4. Step 3: Outbound Connections & Beacon Cadence (`EventCode=3`)
 
 ```spl
 index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode=3
@@ -75,5 +60,5 @@ index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCo
 
 ---
 
-## 6. Next Steps
+## 5. Next Steps
 * **Next Step (Lab 16):** Perform HTTP traffic baseline and User-Agent profiling to identify anomalous or non-browser web clients.

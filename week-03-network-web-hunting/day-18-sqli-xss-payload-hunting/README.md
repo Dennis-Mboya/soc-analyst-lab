@@ -4,22 +4,7 @@
 Hunt SQL injection (SQLi) and Cross-Site Scripting (XSS) payload patterns across web/HTTP log events in Splunk, mapped to **MITRE ATT&CK T1190 (Exploit Public-Facing Application)** and **T1059.007 (Command and Scripting Interpreter: JavaScript)**.
 
 ---
-
-## 2. Phase 3 Lab Tracking Table
-
-| Lab | Title | Status | Report |
-| :--- | :--- | :--- | :--- |
-| 15 | Outbound Network & DNS Beaconing Detection (Sysmon 3 / 22) | Completed | [View Lab](../day-15-outbound-dns-beaconing/README.md) |
-| 16 | HTTP Traffic Baseline & User-Agent Profiling | Completed | [View Lab](../day-16-http-baseline-user-agent/README.md) |
-| 17 | Web Vulnerability Scanner & Recon Detection | Completed | [View Lab](../day-17-web-scanner-recon-detection/README.md) |
-| 18 | SQL Injection & XSS Payload Hunting in Web Logs | Completed | [View Lab](../day-18-sqli-xss-payload-hunting/README.md) |
-| 19 | Internal Lateral Movement & East-West Port Checks | Planned | Pending |
-| 20 | Threat-Intel & Asset Lookup Enrichment (`lookup` / `inputlookup`) | Planned | Pending |
-| 21 | Phase 3 Network & Web Threat Hunting Dashboard | Planned | Pending |
-
----
-
-## 3. Step 1: SQL Injection (SQLi) Payload Hunt
+## 2. Step 1: SQL Injection (SQLi) Payload Hunt
 
 ```spl
 index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcetype=*nginx* OR sourcetype=*iis* OR sourcetype=*proxy* OR "GET " OR "POST " OR "PUT " OR "HEAD " OR "uri" OR "query")
@@ -43,7 +28,7 @@ index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcet
 
 ---
 
-## 4. Step 2: Cross-Site Scripting (XSS) Payload Hunt
+## 3. Step 2: Cross-Site Scripting (XSS) Payload Hunt
 
 ```spl
 index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcetype=*nginx* OR sourcetype=*iis* OR sourcetype=*proxy* OR "GET " OR "POST " OR "PUT " OR "HEAD " OR "uri" OR "query")
@@ -66,7 +51,7 @@ index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcet
 
 ---
 
-## 5. Step 3: Combined Web Exploitation Probe Summary
+## 4. Step 3: Combined Web Exploitation Probe Summary
 
 ```spl
 index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcetype=*nginx* OR sourcetype=*iis* OR sourcetype=*proxy* OR "GET " OR "POST " OR "PUT " OR "HEAD ")
@@ -85,5 +70,5 @@ index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcet
 
 ---
 
-## 6. Next Steps
+## 5. Next Steps
 * **Next Step (Lab 19):** Hunt internal lateral movement and east-west port checks across endpoint and network telemetry.

@@ -4,22 +4,7 @@
 Hunt east-west network connections (Sysmon `EventCode=3`), Windows network/RDP and explicit credential logons (`EventCode=4624` / `4648`), and Linux SSH/remote session telemetry, mapped to **MITRE ATT&CK T1021 (Remote Services)** and **T1046 (Network Service Discovery)**.
 
 ---
-
-## 2. Phase 3 Lab Tracking Table
-
-| Lab | Title | Status | Report |
-| :--- | :--- | :--- | :--- |
-| 15 | Outbound Network & DNS Beaconing Detection (Sysmon 3 / 22) | Completed | [View Lab](../day-15-outbound-dns-beaconing/README.md) |
-| 16 | HTTP Traffic Baseline & User-Agent Profiling | Completed | [View Lab](../day-16-http-baseline-user-agent/README.md) |
-| 17 | Web Vulnerability Scanner & Recon Detection | Completed | [View Lab](../day-17-web-scanner-recon-detection/README.md) |
-| 18 | SQL Injection & XSS Payload Hunting in Web Logs | Completed | [View Lab](../day-18-sqli-xss-payload-hunting/README.md) |
-| 19 | Internal Lateral Movement & East-West Port Checks | Completed | [View Lab](../day-19-internal-lateral-movement/README.md) |
-| 20 | Threat-Intel & Asset Lookup Enrichment (`lookup` / `inputlookup`) | Planned | Pending |
-| 21 | Phase 3 Network & Web Threat Hunting Dashboard | Planned | Pending |
-
----
-
-## 3. Step 1: East-West Network Connections (Sysmon `EventCode=3`)
+## 2. Step 1: East-West Network Connections (Sysmon `EventCode=3`)
 
 ```spl
 index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode=3
@@ -43,7 +28,7 @@ index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCo
 
 ---
 
-## 4. Step 2: Network, RDP & Explicit Credential Logons (`4624` / `4648`)
+## 3. Step 2: Network, RDP & Explicit Credential Logons (`4624` / `4648`)
 
 ```spl
 index=main sourcetype="WinEventLog:Security" EventCode IN (4624, 4648)
@@ -61,7 +46,7 @@ index=main sourcetype="WinEventLog:Security" EventCode IN (4624, 4648)
 
 ---
 
-## 5. Step 3: Linux SSH & Remote Access Telemetry
+## 4. Step 3: Linux SSH & Remote Access Telemetry
 
 ```spl
 index=main sourcetype IN ("linux_secure", "syslog")
@@ -76,5 +61,5 @@ index=main sourcetype IN ("linux_secure", "syslog")
 
 ---
 
-## 6. Next Steps
+## 5. Next Steps
 * **Next Step (Lab 20):** Build threat-intel and asset lookup enrichment (`lookup` / `inputlookup`) to map IPs, hosts, and lateral-movement indicators to criticality tiers.

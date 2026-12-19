@@ -4,22 +4,7 @@
 Audit available HTTP/web/proxy log sources in Splunk, baseline client `User-Agent` strings, HTTP methods, status codes, and source IPs, and distinguish browser traffic from scripted/CLI or missing-`User-Agent` clients mapped to **MITRE ATT&CK T1071.001** and **T1190**.
 
 ---
-
-## 2. Phase 3 Lab Tracking Table
-
-| Lab | Title | Status | Report |
-| :--- | :--- | :--- | :--- |
-| 15 | Outbound Network & DNS Beaconing Detection (Sysmon 3 / 22) | Completed | [View Lab](../day-15-outbound-dns-beaconing/README.md) |
-| 16 | HTTP Traffic Baseline & User-Agent Profiling | Completed | [View Lab](../day-16-http-baseline-user-agent/README.md) |
-| 17 | Web Vulnerability Scanner & Recon Detection | Planned | Pending |
-| 18 | SQL Injection & XSS Payload Hunting in Web Logs | Planned | Pending |
-| 19 | Internal Lateral Movement & East-West Port Checks | Planned | Pending |
-| 20 | Threat-Intel & Asset Lookup Enrichment (`lookup` / `inputlookup`) | Planned | Pending |
-| 21 | Phase 3 Network & Web Threat Hunting Dashboard | Planned | Pending |
-
----
-
-## 3. Step 1: HTTP & Web Log Source Discovery
+## 2. Step 1: HTTP & Web Log Source Discovery
 
 ```spl
 index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcetype=*nginx* OR sourcetype=*iis* OR sourcetype=*proxy* OR "User-Agent" OR "user_agent" OR "http_method" OR "GET " OR "POST ")
@@ -32,7 +17,7 @@ index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcet
 
 ---
 
-## 4. Step 2: HTTP Method, Status Code, Source IP & User-Agent Profile
+## 3. Step 2: HTTP Method, Status Code, Source IP & User-Agent Profile
 
 ```spl
 index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcetype=*nginx* OR sourcetype=*iis* OR sourcetype=*proxy* OR "User-Agent" OR "user_agent" OR "http_method" OR "GET " OR "POST ")
@@ -51,7 +36,7 @@ index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcet
 
 ---
 
-## 5. Step 3: User-Agent Classification
+## 4. Step 3: User-Agent Classification
 
 ```spl
 index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcetype=*nginx* OR sourcetype=*iis* OR sourcetype=*proxy* OR "User-Agent" OR "user_agent" OR "http_method" OR "GET " OR "POST ")
@@ -72,5 +57,5 @@ index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcet
 
 ---
 
-## 6. Next Steps
+## 5. Next Steps
 * **Next Step (Lab 17):** Hunt web vulnerability scanner and reconnaissance indicators in HTTP/web logs.
