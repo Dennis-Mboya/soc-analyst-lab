@@ -4,7 +4,7 @@
 Audit Sysmon network connection (`EventCode=3`) and DNS query (`EventCode=22`) telemetry coverage, map DNS lookups to calling processes, and analyze outbound connection cadence/jitter for beaconing indicators mapped to **MITRE ATT&CK T1071** and **T1568**.
 
 ---
-## 2. Step 1: Sysmon Network (`EventCode=3`) & DNS (`EventCode=22`) Coverage
+## 2. Sysmon Network (`EventCode=3`) & DNS (`EventCode=22`) Coverage
 
 ```spl
 index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode IN (3, 22)
@@ -17,7 +17,7 @@ index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCo
 
 ---
 
-## 3. Step 2: DNS Queries by Process (`EventCode=22`)
+## 3. DNS Queries by Process (`EventCode=22`)
 
 ```spl
 index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode=22
@@ -35,7 +35,7 @@ index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCo
 
 ---
 
-## 4. Step 3: Outbound Connections & Beacon Cadence (`EventCode=3`)
+## 4. Outbound Connections & Beacon Cadence (`EventCode=3`)
 
 ```spl
 index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode=3

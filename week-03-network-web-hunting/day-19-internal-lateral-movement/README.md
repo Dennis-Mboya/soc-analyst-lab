@@ -4,7 +4,7 @@
 Hunt east-west network connections (Sysmon `EventCode=3`), Windows network/RDP and explicit credential logons (`EventCode=4624` / `4648`), and Linux SSH/remote session telemetry, mapped to **MITRE ATT&CK T1021 (Remote Services)** and **T1046 (Network Service Discovery)**.
 
 ---
-## 2. Step 1: East-West Network Connections (Sysmon `EventCode=3`)
+## 2. East-West Network Connections (Sysmon `EventCode=3`)
 
 ```spl
 index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode=3
@@ -28,7 +28,7 @@ index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCo
 
 ---
 
-## 3. Step 2: Network, RDP & Explicit Credential Logons (`4624` / `4648`)
+## 3. Network, RDP & Explicit Credential Logons (`4624` / `4648`)
 
 ```spl
 index=main sourcetype="WinEventLog:Security" EventCode IN (4624, 4648)
@@ -46,7 +46,7 @@ index=main sourcetype="WinEventLog:Security" EventCode IN (4624, 4648)
 
 ---
 
-## 4. Step 3: Linux SSH & Remote Access Telemetry
+## 4. Linux SSH & Remote Access Telemetry
 
 ```spl
 index=main sourcetype IN ("linux_secure", "syslog")

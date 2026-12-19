@@ -4,7 +4,7 @@
 Hunt SQL injection (SQLi) and Cross-Site Scripting (XSS) payload patterns across web/HTTP log events in Splunk, mapped to **MITRE ATT&CK T1190 (Exploit Public-Facing Application)** and **T1059.007 (Command and Scripting Interpreter: JavaScript)**.
 
 ---
-## 2. Step 1: SQL Injection (SQLi) Payload Hunt
+## 2. SQL Injection (SQLi) Payload Hunt
 
 ```spl
 index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcetype=*nginx* OR sourcetype=*iis* OR sourcetype=*proxy* OR "GET " OR "POST " OR "PUT " OR "HEAD " OR "uri" OR "query")
@@ -28,7 +28,7 @@ index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcet
 
 ---
 
-## 3. Step 2: Cross-Site Scripting (XSS) Payload Hunt
+## 3. Cross-Site Scripting (XSS) Payload Hunt
 
 ```spl
 index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcetype=*nginx* OR sourcetype=*iis* OR sourcetype=*proxy* OR "GET " OR "POST " OR "PUT " OR "HEAD " OR "uri" OR "query")
@@ -51,7 +51,7 @@ index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcet
 
 ---
 
-## 4. Step 3: Combined Web Exploitation Probe Summary
+## 4. Combined Web Exploitation Probe Summary
 
 ```spl
 index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcetype=*nginx* OR sourcetype=*iis* OR sourcetype=*proxy* OR "GET " OR "POST " OR "PUT " OR "HEAD ")

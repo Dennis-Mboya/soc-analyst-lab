@@ -5,7 +5,7 @@ Detect and baseline host persistence mechanisms across Windows Scheduled Tasks (
 
 ---
 
-## 2. Step 1: Scheduled Tasks (`4698`) & New Services (`7045`)
+## 2. Scheduled Tasks (`4698`) & New Services (`7045`)
 
 ```spl
 index=main ((sourcetype="WinEventLog:Security" EventCode=4698) OR (sourcetype="WinEventLog:System" EventCode=7045))
@@ -22,7 +22,7 @@ index=main ((sourcetype="WinEventLog:Security" EventCode=4698) OR (sourcetype="W
 
 ---
 
-## 3. Step 2: Registry Persistence Modifications (Sysmon `EventCode=13`)
+## 3. Registry Persistence Modifications (Sysmon `EventCode=13`)
 
 ```spl
 index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode=13
@@ -40,7 +40,7 @@ index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCo
 
 ---
 
-## 4. Step 3: Linux Cron / Systemd / Service Persistence Check
+## 4. Linux Cron / Systemd / Service Persistence Check
 
 ```spl
 index=main sourcetype IN ("linux_secure", "syslog")

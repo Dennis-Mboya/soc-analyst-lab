@@ -5,7 +5,7 @@ Kick off **Phase 2: Endpoint & Authentication Threat Detection** by building rep
 
 ---
 
-## 2. Step 1: Windows Logon & Special Privilege Baseline (`4624` / `4672`)
+## 2. Windows Logon & Special Privilege Baseline (`4624` / `4672`)
 
 ```spl
 index=main sourcetype="WinEventLog:Security" EventCode IN (4624, 4672)
@@ -22,7 +22,7 @@ index=main sourcetype="WinEventLog:Security" EventCode IN (4624, 4672)
 
 ---
 
-## 3. Step 2: Living-off-the-Land & Administrative Binary Execution (Sysmon `EventCode=1`)
+## 3. Living-off-the-Land & Administrative Binary Execution (Sysmon `EventCode=1`)
 
 ```spl
 index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode=1
@@ -42,7 +42,7 @@ index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCo
 
 ---
 
-## 4. Step 3: Linux Privilege & Authentication Events (`linux_secure` / `syslog`)
+## 4. Linux Privilege & Authentication Events (`linux_secure` / `syslog`)
 
 ```spl
 index=main sourcetype IN ("linux_secure", "syslog")

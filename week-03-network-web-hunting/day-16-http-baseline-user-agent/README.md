@@ -4,7 +4,7 @@
 Audit available HTTP/web/proxy log sources in Splunk, baseline client `User-Agent` strings, HTTP methods, status codes, and source IPs, and distinguish browser traffic from scripted/CLI or missing-`User-Agent` clients mapped to **MITRE ATT&CK T1071.001** and **T1190**.
 
 ---
-## 2. Step 1: HTTP & Web Log Source Discovery
+## 2. HTTP & Web Log Source Discovery
 
 ```spl
 index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcetype=*nginx* OR sourcetype=*iis* OR sourcetype=*proxy* OR "User-Agent" OR "user_agent" OR "http_method" OR "GET " OR "POST ")
@@ -17,7 +17,7 @@ index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcet
 
 ---
 
-## 3. Step 2: HTTP Method, Status Code, Source IP & User-Agent Profile
+## 3. HTTP Method, Status Code, Source IP & User-Agent Profile
 
 ```spl
 index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcetype=*nginx* OR sourcetype=*iis* OR sourcetype=*proxy* OR "User-Agent" OR "user_agent" OR "http_method" OR "GET " OR "POST ")
@@ -36,7 +36,7 @@ index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcet
 
 ---
 
-## 4. Step 3: User-Agent Classification
+## 4. User-Agent Classification
 
 ```spl
 index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcetype=*nginx* OR sourcetype=*iis* OR sourcetype=*proxy* OR "User-Agent" OR "user_agent" OR "http_method" OR "GET " OR "POST ")

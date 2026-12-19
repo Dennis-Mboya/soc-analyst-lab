@@ -5,7 +5,7 @@ Detect parent-child process tree anomalies, Living-off-the-Land Binary (LOLBin) 
 
 ---
 
-## 2. Step 1: Parent-Child Process Tree Baselines (`EventCode=1`)
+## 2. Parent-Child Process Tree Baselines (`EventCode=1`)
 
 ```spl
 index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode=1
@@ -29,7 +29,7 @@ index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCo
 
 ---
 
-## 3. Step 2: LOLBins & Proxy Execution Hunt (**MITRE ATT&CK T1218**)
+## 3. LOLBins & Proxy Execution Hunt (**MITRE ATT&CK T1218**)
 
 ```spl
 index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode=1
@@ -49,7 +49,7 @@ index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCo
 
 ---
 
-## 4. Step 3: Binary Path Anomalies & Masquerading (**MITRE ATT&CK T1036**)
+## 4. Binary Path Anomalies & Masquerading (**MITRE ATT&CK T1036**)
 
 ```spl
 index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode=1

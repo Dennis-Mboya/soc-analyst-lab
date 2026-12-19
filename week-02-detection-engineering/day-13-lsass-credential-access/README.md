@@ -5,7 +5,7 @@ Build and validate Search Processing Language (SPL) detection queries for proces
 
 ---
 
-## 2. Step 1: Process Access Targeting `lsass.exe` (Sysmon `EventCode=10`)
+## 2. Process Access Targeting `lsass.exe` (Sysmon `EventCode=10`)
 
 ```spl
 index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode=10
@@ -26,7 +26,7 @@ index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCo
 
 ---
 
-## 3. Step 2: High-Risk `GrantedAccess` Masks & Non-System Callers
+## 3. High-Risk `GrantedAccess` Masks & Non-System Callers
 
 ```spl
 index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode=10
@@ -47,7 +47,7 @@ index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCo
 
 ---
 
-## 4. Step 3: Sysmon `EventCode=10` Telemetry Coverage Audit
+## 4. Sysmon `EventCode=10` Telemetry Coverage Audit
 
 ```spl
 index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode=10

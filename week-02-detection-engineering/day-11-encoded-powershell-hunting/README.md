@@ -5,7 +5,7 @@ Hunt for encoded/obfuscated PowerShell command lines in Sysmon process creation 
 
 ---
 
-## 2. Step 1: Encoded vs. Non-Encoded PowerShell Execution (Sysmon `EventCode=1`)
+## 2. Encoded vs. Non-Encoded PowerShell Execution (Sysmon `EventCode=1`)
 
 ```spl
 index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode=1
@@ -25,7 +25,7 @@ index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCo
 
 ---
 
-## 3. Step 2: PowerShell Script Block Logging Check (`EventCode=4104`)
+## 3. PowerShell Script Block Logging Check (`EventCode=4104`)
 
 ```spl
 index=main EventCode=4104
@@ -44,7 +44,7 @@ index=main EventCode=4104
 
 ---
 
-## 4. Step 3: Non-Forwarder PowerShell Parent Chains
+## 4. Non-Forwarder PowerShell Parent Chains
 
 ```spl
 index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCode=1

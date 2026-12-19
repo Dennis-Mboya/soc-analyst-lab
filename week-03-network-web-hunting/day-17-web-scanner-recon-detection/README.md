@@ -4,7 +4,7 @@
 Hunt web reconnaissance, scanner `User-Agent` signatures, high-rate `404`/`403` enumeration responses, and sensitive-path probes in HTTP/web access logs, mapped to **MITRE ATT&CK T1595 (Active Scanning)** and **T1592 (Gather Victim Host Information)**.
 
 ---
-## 2. Step 1: Scanner & Recon User-Agent Hunt
+## 2. Scanner & Recon User-Agent Hunt
 
 ```spl
 index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcetype=*nginx* OR sourcetype=*iis* OR sourcetype=*proxy* OR "User-Agent" OR "user_agent" OR "http_method" OR "GET " OR "POST ")
@@ -32,7 +32,7 @@ index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcet
 
 ---
 
-## 3. Step 2: High-Rate `404` / `403` & Sensitive-Path Recon Hunt
+## 3. High-Rate `404` / `403` & Sensitive-Path Recon Hunt
 
 ```spl
 index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcetype=*nginx* OR sourcetype=*iis* OR sourcetype=*proxy* OR "GET " OR "POST " OR "PUT " OR "HEAD ")
@@ -52,7 +52,7 @@ index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcet
 
 ---
 
-## 4. Step 3: Web Request Volume & Status Distribution
+## 4. Web Request Volume & Status Distribution
 
 ```spl
 index=* (sourcetype=*http* OR sourcetype=*web* OR sourcetype=*apache* OR sourcetype=*nginx* OR sourcetype=*iis* OR sourcetype=*proxy* OR "GET " OR "POST " OR "PUT " OR "HEAD ")

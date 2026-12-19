@@ -5,7 +5,7 @@ Build and validate Search Processing Language (SPL) detection and correlation qu
 
 ---
 
-## 2. Step 1: Windows Failed Logon Hunt (`EventCode=4625`)
+## 2. Windows Failed Logon Hunt (`EventCode=4625`)
 
 ```spl
 index=main sourcetype="WinEventLog:Security" EventCode=4625
@@ -22,7 +22,7 @@ index=main sourcetype="WinEventLog:Security" EventCode=4625
 
 ---
 
-## 3. Step 2: Failed-to-Successful Logon Correlation (`4625` vs. `4624`)
+## 3. Failed-to-Successful Logon Correlation (`4625` vs. `4624`)
 
 ```spl
 index=main sourcetype="WinEventLog:Security" EventCode IN (4625, 4624)
@@ -41,7 +41,7 @@ index=main sourcetype="WinEventLog:Security" EventCode IN (4625, 4624)
 
 ---
 
-## 4. Step 3: Linux Authentication & Privilege Events (`linux_secure` / `syslog`)
+## 4. Linux Authentication & Privilege Events (`linux_secure` / `syslog`)
 
 ```spl
 index=main sourcetype IN ("linux_secure", "syslog")

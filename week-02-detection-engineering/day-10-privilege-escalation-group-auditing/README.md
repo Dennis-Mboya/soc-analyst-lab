@@ -5,7 +5,7 @@ Audit Windows local/global security group additions (`EventCode=4728` / `4732`),
 
 ---
 
-## 2. Step 1: Security Group Membership Additions (`4728` / `4732`)
+## 2. Security Group Membership Additions (`4728` / `4732`)
 
 ```spl
 index=main sourcetype="WinEventLog:Security" EventCode IN (4728, 4732)
@@ -23,7 +23,7 @@ index=main sourcetype="WinEventLog:Security" EventCode IN (4728, 4732)
 
 ---
 
-## 3. Step 2: Special Privileges Assigned to New Logons (`EventCode=4672`)
+## 3. Special Privileges Assigned to New Logons (`EventCode=4672`)
 
 ```spl
 index=main sourcetype="WinEventLog:Security" EventCode=4672
@@ -39,7 +39,7 @@ index=main sourcetype="WinEventLog:Security" EventCode=4672
 
 ---
 
-## 4. Step 3: Linux Privilege & Session Activity (`linux_secure` / `syslog`)
+## 4. Linux Privilege & Session Activity (`linux_secure` / `syslog`)
 
 ```spl
 index=main sourcetype IN ("linux_secure", "syslog")
