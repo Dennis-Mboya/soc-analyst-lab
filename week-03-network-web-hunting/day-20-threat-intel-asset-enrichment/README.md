@@ -1,6 +1,5 @@
 # Lab 20: Threat-Intel & Asset Lookup Enrichment (`lookup` / `inputlookup`)
 
-[<- Back to Portfolio README](../../README.md)
 
 ## 1. Objective
 Build CSV-backed asset inventory and threat-intelligence lookup tables in Splunk Enterprise and enrich observed Windows, Linux, and web IP telemetry with `inputlookup` and `lookup` to prioritize triage across MITRE ATT&CK **T1071**, **T1021**, and **T1190**.

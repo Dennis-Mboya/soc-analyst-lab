@@ -47,7 +47,7 @@ A hands-on cybersecurity portfolio documenting the deployment, configuration, lo
 | 20 | Threat-Intel & Asset Lookup Enrichment (`lookup` / `inputlookup`) | Completed | [View Lab](week-03-network-web-hunting/day-20-threat-intel-asset-enrichment/README.md) |
 | 21 | Phase 3 Network & Web Threat Hunting Dashboard | Planned | Pending |
 ## Phase 4: Automation, Attack Simulations & Incident Response
-* **Labs 22â€“30:** Scheduled Splunk alerts, Python log parser & IOC extractor, automated threat-intel enrichment, two end-to-end atomic attack simulations with full SOC Incident Reports, repository sanitization audit, and capstone review.
+* **Labs 22–30:** Scheduled Splunk alerts, Python log parser & IOC extractor, automated threat-intel enrichment, two end-to-end atomic attack simulations with full SOC Incident Reports, repository sanitization audit, and capstone review.
 
 
 
