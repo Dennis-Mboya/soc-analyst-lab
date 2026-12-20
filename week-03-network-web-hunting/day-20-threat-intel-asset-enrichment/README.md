@@ -40,3 +40,6 @@ index=main (EventCode=3 OR EventCode IN (4624,4648) OR sourcetype=*http* OR sour
 ## 4. OPSEC & Coverage Notes
 - Lookups use RFC 5737 test/documentation ranges (`198.51.100.0/24`, `203.0.113.0/24`) and sanitized overlay labels.
 - Unmapped external IPs highlight a gap for automated CIDR/ASN enrichment and periodic feed ingestion.
+
+## 5. Next Steps
+* **Next Step (Lab 21):** Build the **Phase 3 Network & Web Threat Hunting Dashboard** to visualize outbound connections, DNS lookups, HTTP/web findings, lateral-movement checks, and threat-intel/asset lookup enrichments in Splunk.
