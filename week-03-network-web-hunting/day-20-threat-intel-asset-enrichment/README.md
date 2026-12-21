@@ -1,4 +1,4 @@
-﻿# Lab 20: Threat-Intel & Asset Lookup Enrichment (`lookup` / `inputlookup`)
+# Lab 20: Threat-Intel & Asset Lookup Enrichment (`lookup` / `inputlookup`)
 
 
 ## 1. Objective

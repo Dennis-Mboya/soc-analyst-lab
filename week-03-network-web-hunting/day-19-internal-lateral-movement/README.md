@@ -1,4 +1,4 @@
-﻿# Lab 19: Internal Lateral Movement & East-West Port Checks
+# Lab 19: Internal Lateral Movement & East-West Port Checks
 
 ## 1. Objective
 Hunt east-west network connections (Sysmon `EventCode=3`), Windows network/RDP and explicit credential logons (`EventCode=4624` / `4648`), and Linux SSH/remote session telemetry, mapped to **MITRE ATT&CK T1021 (Remote Services)** and **T1046 (Network Service Discovery)**.

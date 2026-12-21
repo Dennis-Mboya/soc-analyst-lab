@@ -1,4 +1,4 @@
-﻿# Lab 04: Sysmon Deployment & Operational Telemetry Forwarding
+# Lab 04: Sysmon Deployment & Operational Telemetry Forwarding
 
 ## 1. Objective
 Deploy Microsoft Sysmon v15.22 with a baseline configuration XML (`sysmonconfig-export.xml`) on the Windows 11 endpoint host (`192.168.56.1`), resolve channel-read permissions for the Splunk Universal Forwarder (`10.6.2.5`), and validate `Microsoft-Windows-Sysmon/Operational` telemetry ingestion into `index=main` on Splunk Enterprise (`192.168.56.101`).

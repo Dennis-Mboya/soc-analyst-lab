@@ -1,4 +1,4 @@
-﻿# Lab 06: Core SPL Search Commands, Field Extraction & Statistical Aggregation
+# Lab 06: Core SPL Search Commands, Field Extraction & Statistical Aggregation
 
 ## 1. Objective
 Execute core Search Processing Language (SPL) queries across multi-platform telemetry ingested into `index=main` (Windows Event Logs, Sysmon operational events, and Linux `syslog` / `linux_secure` logs), practicing field extraction (`rex`, `eval`, `coalesce`) and statistical aggregation (`stats`, `top`, `dc`, `values`).

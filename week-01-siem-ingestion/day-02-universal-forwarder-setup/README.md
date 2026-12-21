@@ -1,4 +1,4 @@
-﻿# Lab 02: Splunk Receiving (9997) & Windows Universal Forwarder Setup
+# Lab 02: Splunk Receiving (9997) & Windows Universal Forwarder Setup
 
 ## 1. Objective
 Configure Splunk Enterprise `10.6.2.5` on the Kali Linux SIEM VM to receive forwarded logs over TCP port `9997`, resolve service ownership/permission issues under `/opt/splunk`, deploy the Splunk Universal Forwarder on the Windows endpoint, and verify active TCP ingestion via Search Processing Language (SPL).

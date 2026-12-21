@@ -1,4 +1,4 @@
-﻿# Lab 03: Windows Event Logs (Security, System, Application) Ingestion
+# Lab 03: Windows Event Logs (Security, System, Application) Ingestion
 
 ## 1. Objective
 Configure the Splunk Universal Forwarder (`10.6.2.5`) on the Windows 11 endpoint host to collect native Windows Event Logs (`Application`, `Security`, and `System`) via `inputs.conf`, stream them over TCP port `9997` into the `main` index on Splunk Enterprise, and validate ingested event codes via Search Processing Language (SPL).

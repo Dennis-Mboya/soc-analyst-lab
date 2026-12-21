@@ -1,4 +1,4 @@
-﻿# Lab 01: Splunk Enterprise 10.6.2.5 Setup & Internal Telemetry Baseline
+# Lab 01: Splunk Enterprise 10.6.2.5 Setup & Internal Telemetry Baseline
 
 ## 1. Objective
 Deploy and validate an on-premises **Splunk Enterprise 10.6.2.5** Security Information and Event Management (SIEM) server on Kali Linux, establish an isolated VirtualBox Host-Only network (`192.168.56.0/24`) for future endpoint log forwarding, and verify internal SIEM telemetry (`_internal`) using Search Processing Language (SPL).

@@ -1,4 +1,4 @@
-﻿# Lab 05: Linux Endpoint Syslog & Authentication Log Ingestion
+# Lab 05: Linux Endpoint Syslog & Authentication Log Ingestion
 
 ## 1. Objective
 Configure Splunk Enterprise `10.6.2.5` on the Kali Linux SIEM/endpoint VM (`192.168.56.101`) to collect Linux authentication and system telemetry (`/var/log/linux_auth.log` and `/var/log/linux_syslog.log`) into `index=main`, and validate indexed events via Search Processing Language (SPL).

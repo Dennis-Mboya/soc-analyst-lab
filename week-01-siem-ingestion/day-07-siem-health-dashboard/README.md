@@ -1,4 +1,4 @@
-﻿# Lab 07: Phase 1 SIEM Operational Health & Ingestion Dashboard
+# Lab 07: Phase 1 SIEM Operational Health & Ingestion Dashboard
 
 ## 1. Objective
 Build a centralized Classic Dashboard in Splunk Enterprise `10.6.2.5` (`Phase 1 - SIEM Operational Health & Ingestion Overview`, ID `phase_1_siem_operational_health`) to monitor 24-hour ingestion volume, endpoint coverage, log-family trends over time, and last-seen timestamps while normalizing local endpoint labels for portfolio OPSEC.

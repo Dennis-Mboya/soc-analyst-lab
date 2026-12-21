@@ -1,4 +1,4 @@
-﻿<dashboard version="1.1" theme="dark">
+<dashboard version="1.1" theme="dark">
   <label>Phase 1 - SIEM Operational Health &amp; Ingestion Overview</label>
   <description>Operational telemetry health, normalized endpoint coverage, and ingestion volume across Windows and Linux endpoints.</description>
   <row>

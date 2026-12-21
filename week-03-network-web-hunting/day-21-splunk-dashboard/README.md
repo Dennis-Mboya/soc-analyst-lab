@@ -1,4 +1,4 @@
-﻿# Lab 21: Phase 3 Network & Web Threat Hunting Dashboard
+# Lab 21: Phase 3 Network & Web Threat Hunting Dashboard
 ## 1. Objective
 Build and validate a five-panel Splunk threat-hunting dashboard (`index=main`, 7-day rolling window) visualizing outbound connections, DNS anomalies, lateral-movement checks, and threat-intel/asset lookup enrichments using live Windows/Sysmon telemetry.
 ## 2. Telemetry Scope & Lookup Quirks
