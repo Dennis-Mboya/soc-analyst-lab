@@ -1,4 +1,2 @@
 * text=auto eol=lf
-*.md text=auto eol=lf
-*.ps1 text=auto eol=lf
-*.xml text=auto eol=lf
+*.ps1 text eol=crlf
