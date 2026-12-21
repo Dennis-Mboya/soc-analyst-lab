@@ -24,7 +24,7 @@ index=main sourcetype="WinEventLog:Microsoft-Windows-Sysmon/Operational" EventCo
 | sort - count
 ```
 
-* **Findings (1 Event Across Last 7 Days):** Observed `1` RDP (`3389/tcp`) connection from sanitized overlay address `<OVERLAY_IP_A>` to `<OVERLAY_IP_B>` at `12/18/2026 05:39:30.889` (`is_rfc1918_dst=no`, `lateral_port=yes`). Addresses in `100.64.0.0/10` (CGNAT / overlay VPN space) are non-RFC1918 and should be baselined as expected remote-access paths rather than local `192.168.56.x` east-west scans.
+* **Findings (1 Event Across Last 7 Days):** Observed `1` RDP (`3389/tcp`) connection from sanitized overlay address `<OVERLAY_IP_A>` to `<OVERLAY_IP_B>` at `12/18/2026 05:39:30.889` (`is_rfc1918_dst=no`, `lateral_port=yes`). Addresses in `<REDACTED_IP>/10` (CGNAT / overlay VPN space) are non-RFC1918 and should be baselined as expected remote-access paths rather than local `192.168.56.x` east-west scans.
 
 ---
 
@@ -42,7 +42,7 @@ index=main sourcetype="WinEventLog:Security" EventCode IN (4624, 4648)
 | sort - count
 ```
 
-* **Findings (48 Events Evaluated, 1 Displayed Row):** Correlated `windows-endpoint` `EventCode=4624` (`logon_type=3`, `acct=-`, `src_addrs=<OVERLAY_IP_A>`) at `12/18/2026 05:39:31.853`, aligning with the Step 1 RDP/overlay session.
+* **Findings (48 Events Evaluated, 1 Displayed Row):** Correlated `windows-endpoint` `EventCode=4624` (`logon_type=3`, `acct=-`, `src_addrs=<OVERLAY_IP_A>`) at `12/18/2026 05:39:31.853`, aligning with the Step 1 RDP/overlay session.  <!-- TODO: verify/redact sensitive value -->
 
 ---
 

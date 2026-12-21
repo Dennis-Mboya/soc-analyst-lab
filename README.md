@@ -45,7 +45,7 @@ A hands-on cybersecurity portfolio documenting the deployment, configuration, lo
 | 18 | SQL Injection & XSS Payload Hunting in Web Logs | Completed | [View Lab](week-03-network-web-hunting/day-18-sqli-xss-payload-hunting/README.md) |
 | 19 | Internal Lateral Movement & East-West Port Checks | Completed | [View Lab](week-03-network-web-hunting/day-19-internal-lateral-movement/README.md) |
 | 20 | Threat-Intel & Asset Lookup Enrichment (`lookup` / `inputlookup`) | Completed | [View Lab](week-03-network-web-hunting/day-20-threat-intel-asset-enrichment/README.md) |
-| 21 | Phase 3 Network & Web Threat Hunting Dashboard | Completed | [View Lab](week-03-network-web-hunting/day-21-splunk-dashboard/README.md) |
+| 21 | Phase 3 Network & Web Threat Hunting Dashboard | Completed | [View Lab](phase-3-network-web-hunting/lab-21-splunk-dashboard/README.md) |
 ## Phase 4: Automation, Attack Simulations & Incident Response
 * **Labs 22-30:** Scheduled Splunk alerts, Python log parser & IOC extractor, automated threat-intel enrichment, two end-to-end atomic attack simulations with full SOC Incident Reports, repository sanitization audit, and capstone review.
 

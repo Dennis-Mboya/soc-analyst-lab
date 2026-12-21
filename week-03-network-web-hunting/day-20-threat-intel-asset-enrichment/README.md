@@ -7,7 +7,7 @@ Build CSV-backed asset inventory and threat-intelligence lookup tables in Splunk
 ## 2. Lookup Creation & Verification (`outputlookup` / `inputlookup`)
 Because the restricted lab shell closed on `exit`, both lookup CSVs were generated and persisted directly in Splunk's lookup store via `outputlookup`, then verified together (6 total records: 4 assets, 2 indicators).
 
-- `asset_inventory.csv`: `192.168.56.1` (`windows-endpoint`), `192.168.56.101` (`kali`), `<OVERLAY_IP_A>` (`overlay-peer-a`), `<OVERLAY_IP_B>` (`overlay-peer-b`).
+- `asset_inventory.csv`: `<REDACTED_IP>` (`windows-endpoint`), `<REDACTED_IP>` (`kali`), `<OVERLAY_IP_A>` (`overlay-peer-a`), `<OVERLAY_IP_B>` (`overlay-peer-b`).
 - `threat_intel_ips.csv`: `198.51.100.44` (`c2-beacon-test`, high confidence), `203.0.113.77` (`scanner-probe-test`, medium confidence).
 
 ```spl
@@ -34,7 +34,7 @@ index=main (EventCode=3 OR EventCode IN (4624,4648) OR sourcetype=*http* OR sour
 | sort - ti_match - count
 ```
 
-- **Findings (14 Unique IPs, 0 Threat-Intel Matches):** No traffic matched `198.51.100.44` or `203.0.113.77` (`ti_match=no` across all rows). Inventory enrichment resolved `<OVERLAY_IP_A>` (`overlay-peer-a`, `medium`, count `3`) and `<OVERLAY_IP_B>` (`overlay-peer-b`, `medium`, count `1`). Loopback (`127.0.0.1`, count `48`) and external IPs such as `2.22.197.23` (`4`) and `170.114.52.5` (`3`) lacked inventory mappings.
+- **Findings (14 Unique IPs, 0 Threat-Intel Matches):** No traffic matched `<REDACTED_IP>` or `<REDACTED_IP>` (`ti_match=no` across all rows). Inventory enrichment resolved `<OVERLAY_IP_A>` (`overlay-peer-a`, `medium`, count `3`) and `<OVERLAY_IP_B>` (`overlay-peer-b`, `medium`, count `1`). Loopback (`<REDACTED_IP>`, count `48`) and external IPs such as `<REDACTED_IP>` (`4`) and `<REDACTED_IP>` (`3`) lacked inventory mappings.
 
 ## 4. OPSEC & Coverage Notes
 - Lookups use RFC 5737 test/documentation ranges (`198.51.100.0/24`, `203.0.113.0/24`) and sanitized overlay labels.
